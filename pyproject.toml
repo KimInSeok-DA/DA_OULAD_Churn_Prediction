@@ -1,0 +1,24 @@
+[project]
+name = "da-oulad-churn-prediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "ipython>=9.15.0",
+    "konlpy>=0.6.0",
+    "matplotlib>=3.11.1",
+    "mlxtend>=0.25.0",
+    "nltk>=3.10.0",
+    "numpy>=2.5.1",
+    "pandas>=3.0.3",
+    "pillow>=12.3.0",
+    "plotly>=6.9.0",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.18.0",
+    "seaborn>=0.13.2",
+    "selenium>=4.46.0",
+    "tensorflow>=2.21.0",
+]
